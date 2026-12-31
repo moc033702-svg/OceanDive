@@ -1,0 +1,10 @@
+============================================================
+[需要安装 Python 3.12] 没有找到可用的 Python 3.11–3.13。
+  注意：Windows 商店自带的 python.exe 占位程序、以及过新的 Python 3.14 都不适用。
+  任选一种方式安装后，重新双击「安装 OceanDive.bat」：
+    方式 A（推荐，一行命令）：打开 PowerShell 运行
+      winget install Python.Python.3.12
+    方式 B：浏览器打开 https://www.python.org/downloads/ 下载 Python 3.12 安装包，
+      安装时务必勾选「Add python.exe to PATH」。
+  Already have uv? Run:  uv python install 3.12  then re-run this script.
+============================================================

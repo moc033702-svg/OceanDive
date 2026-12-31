@@ -1,0 +1,1 @@
+[警告] 桌面快捷方式创建失败，可以手动双击 windows\OceanDive.vbs 启动。

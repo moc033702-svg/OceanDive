@@ -1,0 +1,13 @@
+{
+  "name": "skydive-computer-use",
+  "displayName": "OceanDive Computer Use",
+  "version": "0.1.0",
+  "description": "Computer-use MCP server and skill for OceanDive (Windows 10/11 desktop; cross-platform core derived from MiniSkydive): screenshots, mouse/keyboard control, app launching, and desktop task delegation.",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/moc033702-svg/OceanDive",
+  "suggestedPrompts": [
+    "Take a screenshot and summarize what is currently open on my desktop",
+    "Open Google Chrome and navigate to github.com",
+    "Draw a simple flower on the currently open canvas using smooth strokes"
+  ]
+}

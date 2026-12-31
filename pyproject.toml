@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skydive-agent"
+version = "1.0.0"
+description = "OceanDive: local voice wake-word (Xiao Zhu Shou) & push-to-talk Windows desktop AI agent, derived from MiniSkydive"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+
+dependencies = [
+    "httpx>=0.27",
+    "numpy>=1.26",
+    "onnxruntime>=1.18",
+    "pillow>=10.0",
+    "pydantic>=2.6",
+    "pypinyin>=0.50",
+    "python-multipart>=0.0.9",
+    "sherpa-onnx>=1.10",
+    "sounddevice>=0.4.7",
+    "starlette>=0.37",
+    "uvicorn>=0.29",
+    "websockets>=12.0",
+    "comtypes>=1.2; sys_platform == 'win32'",
+    "pynput>=1.7; sys_platform == 'win32'",
+    "mss>=9.0; sys_platform == 'win32'",
+    "pyobjc-framework-Quartz>=10.0; sys_platform == 'darwin'",
+    "pyobjc-framework-ApplicationServices>=10.0; sys_platform == 'darwin'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+skydive-agent = "skydive_agent.cli:main"
+skydive-agent-mcp = "skydive_agent.mcp_server:main"
+
+[project.urls]
+Repository = "https://github.com/moc033702-svg/OceanDive"
+Issues = "https://github.com/moc033702-svg/OceanDive/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+skydive_agent = ["models/*.onnx", "models/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

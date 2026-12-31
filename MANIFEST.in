@@ -1,0 +1,10 @@
+include LICENSE
+include NOTICE
+include THIRD_PARTY_NOTICES.md
+include README.md
+include README.zh-CN.md
+include 使用说明.md
+include pyproject.toml
+recursive-include licenses *.md *.txt
+include src/skydive_agent/models/LICENSE.silero.txt
+include src/skydive_agent/models/silero_vad.onnx

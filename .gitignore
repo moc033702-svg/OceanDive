@@ -1,0 +1,48 @@
+# Python / virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Swift / macOS build artifacts
+app/.build/
+app/build/
+.DS_Store
+
+# Runtime logs, recordings & session history
+runs/
+*.log
+.env
+.env.local
+settings.json
+
+# Release archives & Android binary build caches
+dist/
+*.zip
+*.dmg
+*.apk
+*.jks
+android/.gradle/
+android/build/
+android/app/build/
+android/app/libs/*.aar
+android/app/src/main/assets/models/
+android/keystore/
+
+# Local speech models (SenseVoice / KWS may be materialised under the repo root)
+/models/
+
+# Local live-test config (personal endpoints & tuning; uncomment to publish it)
+config.live_test.toml
+
+# Node / editor / scratch
+node_modules/
+.idea/
+.vscode/
+*.bak
+*.tmp

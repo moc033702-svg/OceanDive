@@ -1,0 +1,34 @@
+OceanDive
+Copyright 2026 JIAYI MO and OceanDive contributors
+
+OceanDive is licensed under the Apache License, Version 2.0 (see the LICENSE file).
+
+Derived work attribution
+-----------------------
+This product is derived from MiniSkydive (https://github.com/MiG-NJU/MiniSkydive),
+licensed under the Apache License, Version 2.0.
+
+Required model attribution (FunASR Model Open Source License Agreement v1.1, Section 2.2)
+----------------------------------------------------------------------------------------
+SenseVoiceSmall by FunAudioLLM / FunASR, Alibaba Group. [Original model](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) · [FunASR Model License v1.1 and SenseVoiceSmall clarification](https://github.com/QwenAudio/SenseVoice/blob/main/MODEL_LICENSE.md)
+
+Plain-text URLs for the notice above:
+  Original model: https://huggingface.co/FunAudioLLM/SenseVoiceSmall
+  FunASR Model License v1.1 and SenseVoiceSmall clarification: https://github.com/QwenAudio/SenseVoice/blob/main/MODEL_LICENSE.md
+
+The verbatim model license and SenseVoiceSmall clarification are distributed in
+licenses/SenseVoiceSmall-MODEL_LICENSE.md.
+
+Other third-party components
+----------------------------
+Wake-word model kws-zipformer-zh-en-3M (k2-fsa / icefall): Apache-2.0
+  Author license confirmation: https://github.com/k2-fsa/sherpa-onnx/issues/3802#issuecomment-6052663364
+
+Silero VAD (silero_vad.onnx): MIT License, Copyright (c) 2020-present Silero Team
+  Full text: src/skydive_agent/models/LICENSE.silero.txt and licenses/LICENSE.silero.txt
+  Upstream: https://github.com/snakers4/silero-vad
+
+pynput (external pip dependency, unmodified): LGPL-3.0
+  Upstream & corresponding source: https://github.com/moses-palmer/pynput
+
+For the complete list of Python dependencies and their licenses, see THIRD_PARTY_NOTICES.md.
